@@ -57,6 +57,7 @@
   .btn:hover{filter:brightness(1.08);}
   .btn.blue{background:linear-gradient(135deg,var(--blue),var(--blue-dark));}
   .btn.green{background:linear-gradient(135deg,var(--green),var(--green-dark));box-shadow:0 4px 12px rgba(4,120,87,.22);}
+  .btn.amber{background:linear-gradient(135deg,#b45309,#92400e);box-shadow:0 4px 12px rgba(180,83,9,.22);}
   .btn .ico{font-size:19px;line-height:1;}
   .desc{
     margin-top:16px;
@@ -116,6 +117,13 @@
       </button>
       <div class="desc">自动连线，从第９行起</div>
       <div class="file">文件：形状连线 VBA.txt</div>
+    </section>
+    <section class="card">
+      <button class="btn amber" onclick="dl('序号填充，支持合并单元格 VBA（自定义选择范围）.txt', 'U3ViIEZpbGxTZXJpYWxOdW1iZXJzQ3VzdG9tUmFuZ2UoKQ0KICAgIERpbSB3cyBBcyBXb3Jrc2hlZXQgDQogICAgRGltIHNlbGVjdGVkUmFuZ2UgQXMgUmFuZ2UNCiAgICBEaW0gY2VsbCBBcyBSYW5nZQ0KICAgIERpbSBzZXJpYWxOdW1iZXIgQXMgTG9uZw0KICAgIERpbSBpIEFzIExvbmcsIHN0YXJ0Um93IEFzIFJhbmdlLCBlbmRSb3cgQXMgUmFuZ2UgDQogICAgDQogICAgJyDorr7nva7opoHmk43kvZznmoTlt6XkvZzooagNCiAgICBTZXQgd3MgPSBBY3RpdmVTaGVldCAnIOWPr+S7peS/ruaUueS4uueJueWumuW3peS9nOihqA0KICAgIA0KICAgICcg6K6p55So5oi36YCJ5oup6KaB5aGr5YWF5bqP5Y+355qE5Yy65Z+fDQogICAgT24gRXJyb3IgUmVzdW1lIE5leHQNCiAgICBTZXQgc2VsZWN0ZWRSYW5nZSA9IEFwcGxpY2F0aW9uLklucHV0Qm94KCBfDQogICAgICAgICLor7fpgInmi6nopoHloavlhYXluo/lj7fnmoTljLrln58iLCBfDQogICAgICAgICLpgInmi6nljLrln58iLCBfDQogICAgICAgIFNlbGVjdGlvbi5BZGRyZXNzLCBfDQogICAgICAgIFR5cGU6PTgpDQogICAgT24gRXJyb3IgR29UbyAwIA0KICAgIA0KICAgICcg5aaC5p6c55So5oi35Y+W5raI6YCJ5oup77yM5YiZ6YCA5Ye6IA0KICAgIElmIHNlbGVjdGVkUmFuZ2UgSXMgTm90aGluZyBUaGVuIEV4aXQgU3ViIA0KICAgIA0KICAgICcg5Yid5aeL5YyW5bqP5Y+3IA0KICAgIHNlcmlhbE51bWJlciA9IEFwcGxpY2F0aW9uLklucHV0Qm94KCBfDQogICAgICAgICLor7fovpPlhaXotbflp4vluo/lj7ciLCBfDQogICAgICAgICLotbflp4vluo/lj7ciLCBfDQogICAgICAgICIxIiwgXw0KICAgICAgICBUeXBlOj0xKSANCiAgICBJZiBzZXJpYWxOdW1iZXIgPSAwIFRoZW4gRXhpdCBTdWIgJyDnlKjmiLflj5bmtoggDQogICAgDQogICAgQXBwbGljYXRpb24uU2NyZWVuVXBkYXRpbmcgPSBGYWxzZQ0KICAgIA0KICAgICcg6YGN5Y6G6YCJ5oup5Yy65Z+f55qE56ys5LiA5YiXDQogICAgaSA9IDENCiAgICBEbyBXaGlsZSBpIDw9IHNlbGVjdGVkUmFuZ2UuUm93cy5Db3VudCANCiAgICAgICAgU2V0IGNlbGwgPSBzZWxlY3RlZFJhbmdlLkNlbGxzKGksIDEpDQogICAgICAgIA0KICAgICAgICAnIOajgOafpeaYr+WQpuaYr+WQiOW5tuWNleWFg+agvCANCiAgICAgICAgSWYgY2VsbC5NZXJnZUNlbGxzIFRoZW4gDQogICAgICAgICAgICAnIOiOt+WPluWQiOW5tuWMuuWfn+eahOihjOaVsA0KICAgICAgICAgICAgU2V0IHN0YXJ0Um93ID0gY2VsbC5NZXJnZUFyZWEuUm93cygxKQ0KICAgICAgICAgICAgU2V0IGVuZFJvdyA9IGNlbGwuTWVyZ2VBcmVhLlJvd3MoY2VsbC5NZXJnZUFyZWEuUm93cy5Db3VudCkNCiAgICAgICAgICAgIA0KICAgICAgICAgICAgJyDloavlhYXnm7jlkIznmoTluo/lj7fliLDlkIjlubbljLrln58gDQogICAgICAgICAgICBGb3IgRWFjaCBjZWxsSW5NZXJnZSBJbiBjZWxsLk1lcmdlQXJlYQ0KICAgICAgICAgICAgICAgIGNlbGxJbk1lcmdlLlZhbHVlID0gc2VyaWFsTnVtYmVyIA0KICAgICAgICAgICAgTmV4dCBjZWxsSW5NZXJnZSANCiAgICAgICAgICAgIA0KICAgICAgICAgICAgJyDnp7vliqjliLDlkIjlubbljLrln5/kuYvlkI4gDQogICAgICAgICAgICBpID0gaSArIGNlbGwuTWVyZ2VBcmVhLlJvd3MuQ291bnQNCiAgICAgICAgRWxzZSANCiAgICAgICAgICAgICcg5Y2V5Liq5Y2V5YWD5qC877yM55u05o6l5aGr5YWF5bqP5Y+3IA0KICAgICAgICAgICAgY2VsbC5WYWx1ZSA9IHNlcmlhbE51bWJlcg0KICAgICAgICAgICAgaSA9IGkgKyAxDQogICAgICAgIEVuZCBJZg0KICAgICAgICANCiAgICAgICAgJyDpgJLlop7luo/lj7cNCiAgICAgICAgc2VyaWFsTnVtYmVyID0gc2VyaWFsTnVtYmVyICsgMTANCiAgICBMb29wIA0KICAgIA0KICAgIEFwcGxpY2F0aW9uLlNjcmVlblVwZGF0aW5nID0gVHJ1ZQ0KICAgIE1zZ0JveCAi5bqP5Y+35aGr5YWF5a6M5oiQ77yBIiwgdmJJbmZvcm1hdGlvbiANCkVuZCBTdWI=')">
+        <span class="ico">№</span>序号填充
+      </button>
+      <div class="desc" style="border-left-color:#b45309">选择要填充的区域并输入起始序号，支持合并单元格，序号按 10 递增填充</div>
+      <div class="file">文件：序号填充，支持合并单元格 VBA（自定义选择范围）.txt</div>
     </section>
   </div>
 
